@@ -7,7 +7,7 @@ public class MainMenu implements Menu{
     int input;
     @Override
     public void displayMenu() {
-        System.out.println("Welcome to GAME !!!");
+        System.out.println("Welcome to Turn Masters !!!");
         System.out.println();
         System.out.println("""
                 1.Start
